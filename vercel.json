@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/solar.html",
+      "permanent": true
+    }
+  ]
+}   
